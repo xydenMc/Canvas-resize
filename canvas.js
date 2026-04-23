@@ -128,6 +128,7 @@ function init() {
 
         circleArray.push(new Circle(x, y, dx, dy, radius));
     }
+    animate();
 }
 
 
@@ -142,4 +143,4 @@ function animate() {
     }
 }
 
-animate();
+init();
